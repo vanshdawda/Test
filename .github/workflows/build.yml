@@ -6,6 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip -o ./*.zip
+      - run: sed -i 's/, emptyList())/)/' hc-test-writer/app/src/main/java/com/example/hctestwriter/MainActivity.kt
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
